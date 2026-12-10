@@ -6,7 +6,8 @@ description: Turn a job description (or several postings for one role) into a sp
 # Job description → specialist agent bundle
 
 Input: one or more job descriptions for one role (pasted text, a file, a doc link or URLs).
-Output: a folder `roles/<role-slug>/` that turns a fresh Claude session into that specialist:
+Output: a folder `roles/<role-slug>/` in the Agent-Builder repo (one folder per agent; see Phase 8)
+that turns a fresh Claude session into that specialist:
 
 ```
 roles/<role-slug>/
@@ -154,8 +155,15 @@ Also write a skill for the role's quality bar if the JD implies one (e.g. code r
 
 ## Phase 8: Deliver
 
-- Put the bundle where the person can get it: a repo if one is attached and the person agreed,
-  otherwise project files. Remove build artifacts (`*.egg-info`, `__pycache__`, venvs).
+- Every agent lives in its own folder in the Agent-Builder repo (Just-Sendem/Agent-Builder):
+  `roles/<role-slug>/`, one folder per agent, all of its files inside it. Never put a bundle
+  anywhere else, and never mix two agents in one folder. If a role is rebuilt, update its
+  existing folder rather than creating a second one.
+- If the agent has a name (e.g. "Magellan"), put it in the bundle's `CLAUDE.md` and README title;
+  the folder keeps the role slug.
+- Add the new folder to the "roles" list in the repo's root `README.md`.
+- Commit on a new branch per agent (`add-<role-slug>`). Remove build artifacts (`*.egg-info`,
+  `__pycache__`, venvs) first.
 - In Claude, offer the most useful skills (this meta-skill plus 1 or 2 role skills) through
   `propose_skills`; the rest are installed from the bundle.
 - Report: bundle location, counts (KB files, tools mapped, MCPs reused vs built, skills), tests
