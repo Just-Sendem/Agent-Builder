@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geo-sourcing-kit"
+version = "0.1.0"
+description = "Agent-native CLI and MCP server for map-data sourcing: license tiers, source compliance register, Wayback CDX dating, open-data portal sweeps, JSON-LD place extraction, place matching and ISO 19157 audit scoring"
+requires-python = ">=3.10"
+dependencies = ["click>=8.1", "mcp>=1.2"]
+
+[project.optional-dependencies]
+match = ["rapidfuzz>=3"]
+test = ["pytest>=8"]
+
+[project.scripts]
+gsk = "gsk.cli:main"
+gsk-mcp = "gsk.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["gsk*"]

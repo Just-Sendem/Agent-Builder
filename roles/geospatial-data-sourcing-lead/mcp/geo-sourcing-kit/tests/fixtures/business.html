@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><title>Luigi's</title>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [
+  {"@type": "WebSite", "name": "Example site", "url": "https://luigis.example"},
+  {"@type": "Restaurant", "@id": "https://luigis.example/#r1", "name": "Luigi's Trattoria",
+   "address": {"@type": "PostalAddress", "streetAddress": "12 Main St", "addressLocality": "Springfield",
+               "addressRegion": "IL", "postalCode": "62701", "addressCountry": {"@type": "Country", "name": "US"}},
+   "geo": {"@type": "GeoCoordinates", "latitude": "39.80", "longitude": -89.64},
+   "telephone": "+1-217-555-0100", "url": "https://luigis.example",
+   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["https://schema.org/Monday", "Tuesday"], "opens": "11:00", "closes": "22:00"}],
+   "sameAs": "https://www.facebook.com/luigis"}
+]}
+</script>
+<script type="application/ld+json">
+[{"@type": "Organization", "name": "Acme Holdings", "address": "1 Corporate Way, Springfield"},
+ {"@type": "WebPage", "name": "Petal Shop page",
+  "mainEntity": {"@type": ["Store", "Florist"], "name": "Petal Shop",
+                 "address": {"streetAddress": "5 Elm St", "addressLocality": "Springfield"},
+                 "openingHours": "Mo-Sa 09:00-18:00",}}]
+</script>
+<script type="text/javascript">var notLd = {"@type": "Restaurant", "name": "Ignored"};</script>
+<script type="application/ld+json">{ this is broken json </script>
+</head><body><h1>Luigi's</h1></body></html>

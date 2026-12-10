@@ -1,0 +1,41 @@
+{
+  "mcpServers": {
+    "gsk-mcp": {
+      "command": "gsk-mcp",
+      "args": []
+    },
+    "duckdb": {
+      "command": "uvx",
+      "args": ["mcp-server-motherduck", "--db-path", ":memory:", "--read-write", "--allow-switch-databases"]
+    },
+    "postgres": {
+      "command": "npx",
+      "args": ["-y", "@toolbox-sdk/server", "--prebuilt=postgres", "--stdio"],
+      "env": {
+        "POSTGRES_HOST": "${POSTGRES_HOST:-localhost}",
+        "POSTGRES_PORT": "${POSTGRES_PORT:-5432}",
+        "POSTGRES_DATABASE": "${POSTGRES_DATABASE:-gis}",
+        "POSTGRES_USER": "${POSTGRES_USER:-gsl_agent_ro}",
+        "POSTGRES_PASSWORD": "${POSTGRES_PASSWORD:-}"
+      }
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    },
+    "openstreetmap": {
+      "command": "npx",
+      "args": ["-y", "@cyanheads/openstreetmap-mcp-server"],
+      "env": { "OSM_USER_AGENT": "${OSM_USER_AGENT:-geo-sourcing-agent/0.1}" }
+    },
+    "wikidata": {
+      "type": "http",
+      "url": "https://wd-mcp.wmcloud.org/mcp"
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": { "Authorization": "Bearer ${GITHUB_PAT}" }
+    }
+  }
+}

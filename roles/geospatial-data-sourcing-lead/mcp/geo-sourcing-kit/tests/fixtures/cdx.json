@@ -1,0 +1,6 @@
+[["timestamp","original","statuscode","digest","mimetype"],
+["20190105120000","https://shop.example/store/42","200","AAAA","text/html"],
+["20200611080000","https://shop.example/store/42","200","BBBB","text/html"],
+["20210301093000","https://shop.example/store/42","200","BBBB","text/html"],
+["20210915170000","https://shop.example/store/42","404","CCCC","text/html"],
+["20220120101010","https://shop.example/store/42","404","CCCC","text/html"]]

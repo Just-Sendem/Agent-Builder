@@ -7,6 +7,7 @@ exists), the role's skills, and a bootstrap (`CLAUDE.md`, `.mcp.json`, `setup.sh
 ```
 meta-skill/jd-to-agent/        the generic skill (SKILL.md + templates/)
 roles/android-sdet/            first output: Android SDET, from 9 real postings
+roles/geospatial-data-sourcing-lead/   "Magellan": Geospatial Data Sourcing Lead (digital cartographer)
 ```
 
 ## Use the meta-skill
@@ -18,6 +19,9 @@ deliver.
 
 ## Use the Android SDET bundle
 See `roles/android-sdet/README.md`.
+
+## Use the Geospatial Data Sourcing Lead bundle (Magellan)
+See `roles/geospatial-data-sourcing-lead/README.md`.
 
 ## References
 - CLI-Anything (method used to build missing tools): https://github.com/HKUDS/CLI-Anything
