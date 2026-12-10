@@ -1,0 +1,24 @@
+# jd-to-agent
+
+Give it a job description; get back everything a fresh Claude session needs to work as that specialist:
+a knowledge base, a tool inventory, each tool mapped to an MCP server (or a new one built where none
+exists), the role's skills, and a bootstrap (`CLAUDE.md`, `.mcp.json`, `setup.sh`).
+
+```
+meta-skill/jd-to-agent/        the generic skill (SKILL.md + templates/)
+roles/android-sdet/            first output: Android SDET, from 9 real postings
+```
+
+## Use the meta-skill
+Install `meta-skill/jd-to-agent/` into `~/.claude/skills/jd-to-agent/` (or accept it from the skill card
+in Claude), then: "Use jd-to-agent on this job description: …". It runs 8 phases: normalize the JD,
+research the KB, inventory tools, map tools to MCPs (connectors → official → registries → CLI-Hub),
+build missing MCPs with the CLI-Anything method, write role skills, bootstrap and acceptance check,
+deliver.
+
+## Use the Android SDET bundle
+See `roles/android-sdet/README.md`.
+
+## References
+- CLI-Anything (method used to build missing tools): https://github.com/HKUDS/CLI-Anything
+- MCP registry: https://registry.modelcontextprotocol.io

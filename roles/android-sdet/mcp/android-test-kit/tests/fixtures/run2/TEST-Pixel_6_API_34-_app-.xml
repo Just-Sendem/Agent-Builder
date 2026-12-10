@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.example.app.LoginTest" tests="3" failures="0" errors="0" skipped="1" time="4.2" hostname="localhost">
+  <properties><property name="device" value="Pixel_6_API_34(AVD) - 14" /><property name="flavor" value="" /></properties>
+  <testcase name="loginSucceeds" classname="com.example.app.LoginTest" time="1.5" ><failure message="AssertionError: expected Welcome">java.lang.AssertionError: expected Welcome
+	at com.example.app.LoginTest.loginSucceeds(LoginTest.kt:20)</failure></testcase>
+  <testcase name="feedScrolls" classname="com.example.app.FeedTest" time="2.1" ><failure message="androidx.test.espresso.NoMatchingViewException: No views in hierarchy found matching: with id: com.example.app:id/feed">androidx.test.espresso.NoMatchingViewException: No views in hierarchy found matching
+	at com.example.app.FeedTest.feedScrolls(FeedTest.kt:42)</failure></testcase>
+  <testcase name="settingsOpens" classname="com.example.app.SettingsTest" time="0.6" />
+  <testcase name="ignoredOne" classname="com.example.app.SettingsTest" time="0"><skipped /></testcase>
+</testsuite>

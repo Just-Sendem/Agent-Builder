@@ -1,0 +1,13 @@
+{
+  "_comment": "Add the entries your team uses to .mcp.json. In Claude, Bitrise and CircleCI are also available as connectors.",
+  "mcpServers": {
+    "sauce": {
+      "command": "sauce-api-mcp",
+      "env": { "SAUCE_USERNAME": "${SAUCE_USERNAME}", "SAUCE_ACCESS_KEY": "${SAUCE_ACCESS_KEY}", "SAUCE_REGION": "US_WEST" }
+    },
+    "sauce-rdc": {
+      "command": "sauce-api-mcp-rdc",
+      "env": { "SAUCE_USERNAME": "${SAUCE_USERNAME}", "SAUCE_ACCESS_KEY": "${SAUCE_ACCESS_KEY}" }
+    }
+  }
+}
